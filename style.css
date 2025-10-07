@@ -1,0 +1,23 @@
+body{
+    background: radial-gradient(circle, rgb(114, 172, 238),rgb(156, 161, 164));
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+img {
+    height: 80;
+    width: 80;
+}
+
+#header {
+    background-color: rgb(244, 240, 234);
+    padding: 15px;
+    margin-top: 30px;
+    color: rgb(60, 129, 232);
+    border: 5px dashed rgb(72, 78, 245);
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-bottom: 80px;
+}
+
+
+
